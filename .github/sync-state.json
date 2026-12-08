@@ -1,5 +1,5 @@
 {
-  "cutoff": "2026-12-08T10:24:40+09:00",
+  "cutoff": "2026-12-09T02:44:36+09:00",
   "processedPosts": [
     {
       "url": "https://kenel.tistory.com/418",
@@ -2781,6 +2781,13 @@
       "lastMod": "2026-12-07T14:16:09.000Z",
       "publishedAt": "2026-11-30T01:15:00.000Z",
       "processedAt": "2026-12-08T10:29:40+09:00"
+    },
+    {
+      "url": "https://kenel.tistory.com/463",
+      "title": "Swemo - Iteration 14: 인라인 편집",
+      "lastMod": "2026-12-08T09:35:27.000Z",
+      "publishedAt": "2026-12-08T09:34:00.000Z",
+      "processedAt": "2026-12-09T02:49:36+09:00"
     }
   ]
 }
