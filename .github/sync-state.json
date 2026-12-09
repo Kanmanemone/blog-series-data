@@ -1,5 +1,5 @@
 {
-  "cutoff": "2026-12-09T02:44:36+09:00",
+  "cutoff": "2026-12-09T12:18:44+09:00",
   "processedPosts": [
     {
       "url": "https://kenel.tistory.com/418",
@@ -359,9 +359,9 @@
     {
       "url": "https://kenel.tistory.com/343",
       "rawSeriesName": "디베이터",
-      "processedAt": "2026-08-10T03:42:55+09:00",
+      "processedAt": "2026-12-09T12:23:44+09:00",
       "title": "디베이터 - 테크놀로지",
-      "lastMod": "2025-12-09T03:18:16.000Z",
+      "lastMod": "2026-12-09T03:06:30.000Z",
       "publishedAt": "2025-07-21T12:28:00.000Z"
     },
     {
@@ -2788,6 +2788,20 @@
       "lastMod": "2026-12-08T09:35:27.000Z",
       "publishedAt": "2026-12-08T09:34:00.000Z",
       "processedAt": "2026-12-09T02:49:36+09:00"
+    },
+    {
+      "url": "https://kenel.tistory.com/464",
+      "title": "자동화의 출발점",
+      "lastMod": "2026-12-09T02:49:31.000Z",
+      "publishedAt": "2026-12-09T01:25:00.000Z",
+      "processedAt": "2026-12-09T12:23:44+09:00"
+    },
+    {
+      "url": "https://kenel.tistory.com/465",
+      "title": "All Code Is Slop (Except Mine) 리뷰",
+      "lastMod": "2026-12-09T02:49:57.000Z",
+      "publishedAt": "2026-12-09T01:16:00.000Z",
+      "processedAt": "2026-12-09T12:23:44+09:00"
     }
   ]
 }
