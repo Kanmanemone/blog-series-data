@@ -1,5 +1,5 @@
 {
-  "cutoff": "2026-12-10T05:04:34+09:00",
+  "cutoff": "2026-12-10T22:27:10+09:00",
   "processedPosts": [
     {
       "url": "https://kenel.tistory.com/418",
@@ -2764,9 +2764,9 @@
     {
       "url": "https://kenel.tistory.com/461",
       "title": "[Android] 앱 배포를 위한 절차",
-      "lastMod": "2026-12-09T05:55:39.000Z",
+      "lastMod": "2026-12-10T13:24:10.000Z",
       "publishedAt": "2026-11-30T02:43:00.000Z",
-      "processedAt": "2026-12-10T05:09:34+09:00"
+      "processedAt": "2026-12-10T22:32:10+09:00"
     },
     {
       "url": "https://kenel.tistory.com/460",
@@ -2785,23 +2785,30 @@
     {
       "url": "https://kenel.tistory.com/463",
       "title": "Swemo - Iteration 14: 인라인 편집",
-      "lastMod": "2026-12-09T13:33:24.000Z",
+      "lastMod": "2026-12-10T09:09:36.000Z",
       "publishedAt": "2026-12-08T09:34:00.000Z",
-      "processedAt": "2026-12-10T05:09:34+09:00"
+      "processedAt": "2026-12-10T22:32:10+09:00"
     },
     {
       "url": "https://kenel.tistory.com/464",
       "title": "자동화의 출발점",
-      "lastMod": "2026-12-09T02:49:31.000Z",
+      "lastMod": "2026-12-10T13:19:48.000Z",
       "publishedAt": "2026-12-09T01:25:00.000Z",
-      "processedAt": "2026-12-09T12:23:44+09:00"
+      "processedAt": "2026-12-10T22:32:10+09:00"
     },
     {
       "url": "https://kenel.tistory.com/465",
       "title": "All Code Is Slop (Except Mine) 리뷰",
-      "lastMod": "2026-12-09T02:49:57.000Z",
+      "lastMod": "2026-12-10T13:22:27.000Z",
       "publishedAt": "2026-12-09T01:16:00.000Z",
-      "processedAt": "2026-12-09T12:23:44+09:00"
+      "processedAt": "2026-12-10T22:32:10+09:00"
+    },
+    {
+      "url": "https://kenel.tistory.com/466",
+      "title": "[Android] 정적 분석 - Lint 기초",
+      "lastMod": "2026-12-10T13:19:12.000Z",
+      "publishedAt": "2026-12-10T04:11:00.000Z",
+      "processedAt": "2026-12-10T22:32:10+09:00"
     }
   ]
 }
