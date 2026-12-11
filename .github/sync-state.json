@@ -1,5 +1,5 @@
 {
-  "cutoff": "2026-12-10T22:27:10+09:00",
+  "cutoff": "2026-12-11T17:53:18+09:00",
   "processedPosts": [
     {
       "url": "https://kenel.tistory.com/418",
@@ -727,9 +727,9 @@
     {
       "url": "https://kenel.tistory.com/283",
       "rawSeriesName": null,
-      "processedAt": "2026-08-10T16:45:10+09:00",
+      "processedAt": "2026-12-11T17:58:18+09:00",
       "title": "일론 머스크의 사고법",
-      "lastMod": "2026-02-24T05:54:17.000Z",
+      "lastMod": "2026-12-11T05:30:00.000Z",
       "publishedAt": "2025-01-24T12:35:00.000Z"
     },
     {
@@ -2764,16 +2764,16 @@
     {
       "url": "https://kenel.tistory.com/461",
       "title": "[Android] 앱 배포를 위한 절차",
-      "lastMod": "2026-12-10T13:24:10.000Z",
+      "lastMod": "2026-12-11T07:40:17.000Z",
       "publishedAt": "2026-11-30T02:43:00.000Z",
-      "processedAt": "2026-12-10T22:32:10+09:00"
+      "processedAt": "2026-12-11T17:58:18+09:00"
     },
     {
       "url": "https://kenel.tistory.com/460",
       "title": "Swemo - Iteration 13: MVP 2 구현 (2/2)",
-      "lastMod": "2026-12-07T14:16:16.000Z",
+      "lastMod": "2026-12-11T07:39:05.000Z",
       "publishedAt": "2026-11-30T02:36:00.000Z",
-      "processedAt": "2026-12-08T10:29:40+09:00"
+      "processedAt": "2026-12-11T17:58:18+09:00"
     },
     {
       "url": "https://kenel.tistory.com/458",
@@ -2806,9 +2806,9 @@
     {
       "url": "https://kenel.tistory.com/466",
       "title": "[Android] 정적 분석 - Lint 기초",
-      "lastMod": "2026-12-10T13:19:12.000Z",
+      "lastMod": "2026-12-11T03:07:23.000Z",
       "publishedAt": "2026-12-10T04:11:00.000Z",
-      "processedAt": "2026-12-10T22:32:10+09:00"
+      "processedAt": "2026-12-11T17:58:18+09:00"
     }
   ]
 }
