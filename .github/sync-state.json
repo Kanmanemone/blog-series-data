@@ -1,5 +1,5 @@
 {
-  "cutoff": "2026-12-16T14:35:13+09:00",
+  "cutoff": "2026-12-21T13:28:17+09:00",
   "processedPosts": [
     {
       "url": "https://kenel.tistory.com/418",
@@ -34,9 +34,9 @@
     {
       "url": "https://kenel.tistory.com/412",
       "rawSeriesName": "2026 Build with AI: Hands-on Campus",
-      "processedAt": "2026-08-10T03:42:55+09:00",
+      "processedAt": "2026-12-21T13:33:17+09:00",
       "title": "2026 Build with AI: Hands-on Campus - 5월부터 과제는 에이전트에게 맡기고 대학생활 즐겨보기 (feat.Kotlin)",
-      "lastMod": "2026-08-09T08:25:03.000Z",
+      "lastMod": "2026-12-21T02:18:50.000Z",
       "publishedAt": "2026-07-11T11:19:00.000Z"
     },
     {
@@ -49,9 +49,10 @@
     {
       "url": "https://kenel.tistory.com/406",
       "rawSeriesName": "2026 Build with AI: Hands-on Campus",
-      "processedAt": "2026-08-09T16:43:28+09:00",
+      "processedAt": "2026-12-21T13:33:17+09:00",
       "title": "[콘퍼런스] 2026 Build with AI: Hands-on Campus - 참석 후기",
-      "lastMod": "2026-07-11T12:09:41.000Z"
+      "lastMod": "2026-12-21T02:30:29.000Z",
+      "publishedAt": "2026-07-10T08:39:00.000Z"
     },
     {
       "url": "https://kenel.tistory.com/411",
@@ -2764,9 +2765,9 @@
     {
       "url": "https://kenel.tistory.com/461",
       "title": "[Android] 앱 배포를 위한 절차",
-      "lastMod": "2026-12-15T13:31:51.000Z",
+      "lastMod": "2026-12-21T04:21:22.000Z",
       "publishedAt": "2026-11-30T02:43:00.000Z",
-      "processedAt": "2026-12-16T14:40:13+09:00"
+      "processedAt": "2026-12-21T13:33:17+09:00"
     },
     {
       "url": "https://kenel.tistory.com/460",
@@ -2809,6 +2810,20 @@
       "lastMod": "2026-12-11T03:07:23.000Z",
       "publishedAt": "2026-12-10T04:11:00.000Z",
       "processedAt": "2026-12-11T17:58:18+09:00"
+    },
+    {
+      "url": "https://kenel.tistory.com/467",
+      "title": "[Android] Google Play 업로드용 앱 번들(.aab) 만들기",
+      "lastMod": "2026-12-21T04:23:41.000Z",
+      "publishedAt": "2026-12-21T04:20:00.000Z",
+      "processedAt": "2026-12-21T13:33:17+09:00"
+    },
+    {
+      "url": "https://kenel.tistory.com/413",
+      "title": "2026 Build with AI: Hands-on Campus - 단기/장기 메모리를 활용해 까먹지 않는 나만의 AI 학습 챗봇 만들기",
+      "lastMod": "2026-12-21T02:27:11.000Z",
+      "publishedAt": "2026-12-21T02:11:00.000Z",
+      "processedAt": "2026-12-21T13:33:17+09:00"
     }
   ]
 }
