@@ -1,0 +1,17 @@
+{
+  "listName": "배포",
+  "items": [
+    {
+      "title": "[Android] 배포 - 앱 배포를 위한 기본 절차",
+      "url": "https://kenel.tistory.com/461"
+    },
+    {
+      "title": "[Android] 배포 - Google Play 업로드용 앱 번들(.aab) 만들기",
+      "url": "https://kenel.tistory.com/467"
+    },
+    {
+      "title": "[Android] 배포 - 앱 설정 작업",
+      "url": "https://kenel.tistory.com/468"
+    }
+  ]
+}

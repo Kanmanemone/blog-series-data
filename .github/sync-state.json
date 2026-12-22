@@ -1,5 +1,5 @@
 {
-  "cutoff": "2026-12-21T13:28:17+09:00",
+  "cutoff": "2026-12-22T09:04:51+09:00",
   "processedPosts": [
     {
       "url": "https://kenel.tistory.com/418",
@@ -2764,10 +2764,10 @@
     },
     {
       "url": "https://kenel.tistory.com/461",
-      "title": "[Android] 앱 배포를 위한 절차",
-      "lastMod": "2026-12-21T04:21:22.000Z",
+      "title": "[Android] 배포 - 앱 배포를 위한 기본 절차",
+      "lastMod": "2026-12-21T06:06:54.000Z",
       "publishedAt": "2026-11-30T02:43:00.000Z",
-      "processedAt": "2026-12-21T13:33:17+09:00"
+      "processedAt": "2026-12-22T09:09:51+09:00"
     },
     {
       "url": "https://kenel.tistory.com/460",
@@ -2786,9 +2786,9 @@
     {
       "url": "https://kenel.tistory.com/463",
       "title": "Swemo - Iteration 14: 인라인 편집",
-      "lastMod": "2026-12-10T09:09:36.000Z",
+      "lastMod": "2026-12-21T13:16:52.000Z",
       "publishedAt": "2026-12-08T09:34:00.000Z",
-      "processedAt": "2026-12-10T22:32:10+09:00"
+      "processedAt": "2026-12-22T09:09:51+09:00"
     },
     {
       "url": "https://kenel.tistory.com/464",
@@ -2813,17 +2813,24 @@
     },
     {
       "url": "https://kenel.tistory.com/467",
-      "title": "[Android] Google Play 업로드용 앱 번들(.aab) 만들기",
-      "lastMod": "2026-12-21T04:23:41.000Z",
+      "title": "[Android] 배포 - Google Play 업로드용 앱 번들(.aab) 만들기",
+      "lastMod": "2026-12-21T05:42:26.000Z",
       "publishedAt": "2026-12-21T04:20:00.000Z",
-      "processedAt": "2026-12-21T13:33:17+09:00"
+      "processedAt": "2026-12-22T09:09:51+09:00"
     },
     {
       "url": "https://kenel.tistory.com/413",
       "title": "2026 Build with AI: Hands-on Campus - 단기/장기 메모리를 활용해 까먹지 않는 나만의 AI 학습 챗봇 만들기",
-      "lastMod": "2026-12-21T02:27:11.000Z",
+      "lastMod": "2026-12-21T13:14:32.000Z",
       "publishedAt": "2026-12-21T02:11:00.000Z",
-      "processedAt": "2026-12-21T13:33:17+09:00"
+      "processedAt": "2026-12-22T09:09:51+09:00"
+    },
+    {
+      "url": "https://kenel.tistory.com/468",
+      "title": "[Android] 배포 - 앱 설정 작업",
+      "lastMod": "2026-12-21T06:11:04.000Z",
+      "publishedAt": "2026-12-21T06:06:00.000Z",
+      "processedAt": "2026-12-22T09:09:51+09:00"
     }
   ]
 }
